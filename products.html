@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products & Packages - NR Security Systems Services LLC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>NR Security Systems</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="services.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link active">Products & Packages</a>
+                </li>
+                <li class="nav-item">
+                    <a href="monitoring.html" class="nav-link">Monitoring & Support</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Security Packages & Products</h1>
+            <p>Choose from our comprehensive security packages or build your custom solution</p>
+        </div>
+    </section>
+
+    <!-- Residential Packages -->
+    <section class="packages-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Residential Security Packages</h2>
+                <p>Complete home security solutions designed for different needs and budgets</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Basic Home Security</h3>
+                        <div class="package-price">
+                            <span class="price">$299</span>
+                            <span class="period">one-time</span>
+                        </div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 4 HD Security Cameras</li>
+                            <li><i class="fas fa-check"></i> Motion Detection Sensors</li>
+                            <li><i class="fas fa-check"></i> Door/Window Sensors</li>
+                            <li><i class="fas fa-check"></i> Mobile App Control</li>
+                            <li><i class="fas fa-check"></i> Night Vision Capability</li>
+                            <li><i class="fas fa-check"></i> 1 Year Warranty</li>
+                        </ul>
+                    </div>
+                    <div class="package-actions">
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('res-1', 'residential')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="contact.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="package-card featured">
+                    <div class="package-badge">Most Popular</div>
+                    <div class="package-header">
+                        <h3>Premium Home Security</h3>
+                        <div class="package-price">
+                            <span class="price">$599</span>
+                            <span class="period">one-time</span>
+                        </div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 8 HD Security Cameras</li>
+                            <li><i class="fas fa-check"></i> Smart Door Locks</li>
+                            <li><i class="fas fa-check"></i> 24/7 Professional Monitoring</li>
+                            <li><i class="fas fa-check"></i> Mobile App + Web Access</li>
+                            <li><i class="fas fa-check"></i> Advanced Motion Detection</li>
+                            <li><i class="fas fa-check"></i> Cloud Storage (30 days)</li>
+                            <li><i class="fas fa-check"></i> 2 Year Warranty</li>
+                        </ul>
+                    </div>
+                    <div class="package-actions">
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('res-2', 'residential')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="contact.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Smart Home Integration</h3>
+                        <div class="package-price">
+                            <span class="price">$899</span>
+                            <span class="period">one-time</span>
+                        </div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 12 HD Security Cameras</li>
+                            <li><i class="fas fa-check"></i> Complete Smart Home Control</li>
+                            <li><i class="fas fa-check"></i> Voice Assistant Integration</li>
+                            <li><i class="fas fa-check"></i> Automated Lighting Control</li>
+                            <li><i class="fas fa-check"></i> Climate Control Integration</li>
+                            <li><i class="fas fa-check"></i> Unlimited Cloud Storage</li>
+                            <li><i class="fas fa-check"></i> 3 Year Warranty</li>
+                        </ul>
+                    </div>
+                    <div class="package-actions">
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('res-3', 'residential')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="contact.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commercial Packages -->
+    <section class="packages-section commercial-packages">
+        <div class="container">
+            <div class="section-header">
+                <h2>Commercial Security Packages</h2>
+                <p>Enterprise-level security solutions for businesses of all sizes</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Small Business Security</h3>
+                        <div class="package-price">
+                            <span class="price">$799</span>
+                            <span class="period">one-time</span>
+                        </div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 6 HD Security Cameras</li>
+                            <li><i class="fas fa-check"></i> Basic Access Control</li>
+                            <li><i class="fas fa-check"></i> Motion Detection</li>
+                            <li><i class="fas fa-check"></i> Remote Monitoring</li>
+                            <li><i class="fas fa-check"></i> Mobile App Access</li>
+                            <li><i class="fas fa-check"></i> 1 Year Support</li>
+                        </ul>
+                    </div>
+                    <div class="package-actions">
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('com-1', 'commercial')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="contact.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="package-card featured">
+                    <div class="package-badge">Best Value</div>
+                    <div class="package-header">
+                        <h3>Medium Business Security</h3>
+                        <div class="package-price">
+                            <span class="price">$1,499</span>
+                            <span class="period">one-time</span>
+                        </div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 12 HD Security Cameras</li>
+                            <li><i class="fas fa-check"></i> Advanced Access Control</li>
+                            <li><i class="fas fa-check"></i> 24/7 Professional Monitoring</li>
+                            <li><i class="fas fa-check"></i> Video Analytics</li>
+                            <li><i class="fas fa-check"></i> Centralized Management</li>
+                            <li><i class="fas fa-check"></i> Cloud Storage (90 days)</li>
+                            <li><i class="fas fa-check"></i> 2 Year Support</li>
+                        </ul>
+                    </div>
+                    <div class="package-actions">
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('com-2', 'commercial')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="contact.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Enterprise Security Solution</h3>
+                        <div class="package-price">
+                            <span class="price">$2,999</span>
+                            <span class="period">one-time</span>
+                        </div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Unlimited HD Cameras</li>
+                            <li><i class="fas fa-check"></i> Biometric Access Control</li>
+                            <li><i class="fas fa-check"></i> Dedicated Monitoring Station</li>
+                            <li><i class="fas fa-check"></i> AI Video Analytics</li>
+                            <li><i class="fas fa-check"></i> Multi-Site Management</li>
+                            <li><i class="fas fa-check"></i> Unlimited Cloud Storage</li>
+                            <li><i class="fas fa-check"></i> 5 Year Support</li>
+                        </ul>
+                    </div>
+                    <div class="package-actions">
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('com-3', 'commercial')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <a href="contact.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add-On Products -->
+    <section class="addons-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Add-On Products & Accessories</h2>
+                <p>Enhance your security system with these additional products</p>
+            </div>
+            <div class="addons-grid">
+                <div class="addon-card">
+                    <div class="addon-image">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="addon-content">
+                        <h3>Additional Camera</h3>
+                        <p>High-definition security camera with night vision and motion detection capabilities.</p>
+                        <div class="addon-price">$99</div>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('acc-1', 'accessories')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="addon-card">
+                    <div class="addon-image">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <div class="addon-content">
+                        <h3>Smart Door Lock</h3>
+                        <p>Keyless entry system with mobile app control and guest access management.</p>
+                        <div class="addon-price">$199</div>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('acc-2', 'accessories')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="addon-card">
+                    <div class="addon-image">
+                        <i class="fas fa-sensor-smoke"></i>
+                    </div>
+                    <div class="addon-content">
+                        <h3>Motion Sensor</h3>
+                        <p>Wireless motion sensor with instant alerts and customizable sensitivity settings.</p>
+                        <div class="addon-price">$49</div>
+                        <button class="btn btn-primary add-to-cart" onclick="addToCart('acc-3', 'accessories')">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Solutions -->
+    <section class="custom-solutions">
+        <div class="container">
+            <div class="custom-content">
+                <div class="custom-text">
+                    <h2>Need a Custom Solution?</h2>
+                    <p>Every property is unique, and so are your security needs. Our team of experts can design a completely customized security solution tailored to your specific requirements, budget, and property layout.</p>
+                    <div class="custom-features">
+                        <div class="custom-feature">
+                            <i class="fas fa-drafting-compass"></i>
+                            <div>
+                                <h3>Custom Design</h3>
+                                <p>Tailored security system design based on your property analysis</p>
+                            </div>
+                        </div>
+                        <div class="custom-feature">
+                            <i class="fas fa-cogs"></i>
+                            <div>
+                                <h3>Flexible Configuration</h3>
+                                <p>Mix and match components to create your perfect security setup</p>
+                            </div>
+                        </div>
+                        <div class="custom-feature">
+                            <i class="fas fa-handshake"></i>
+                            <div>
+                                <h3>Personal Consultation</h3>
+                                <p>One-on-one consultation with our security experts</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="custom-actions">
+                        <a href="contact.html" class="btn btn-primary">Request Custom Quote</a>
+                        <a href="tel:+19143345549" class="btn btn-outline">Call for Consultation</a>
+                    </div>
+                </div>
+                <div class="custom-image">
+                    <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Custom Security Solution">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common questions about our security packages</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What's included in the installation?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our installation includes professional mounting of all equipment, system configuration, testing, and user training. We also provide all necessary wiring and setup for optimal performance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer financing options?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer flexible financing options to make professional security accessible. Contact us to discuss payment plans that work with your budget.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I upgrade my package later?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Our systems are designed to be scalable. You can add cameras, sensors, or upgrade to more advanced features at any time.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What kind of warranty do you provide?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All our packages include comprehensive warranties ranging from 1-5 years depending on the package. This covers equipment, installation, and technical support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Secure Your Property?</h2>
+                <p>Get a free consultation and customized quote for your security needs.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get Free Quote</a>
+                    <a href="tel:+19143345549" class="btn btn-outline">Call: +1 (914) 334-5549</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NR Security Systems Services LLC</h3>
+                    <p>Professional security solutions for residential and commercial properties in NYC and Upper New York regions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +1 (914) 334-5549</p>
+                        <p><i class="fas fa-envelope"></i> nrsystemservices@gmail.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> NYC & Upper New York</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NR Security Systems Services LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Shopping Cart</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems"></div>
+                <div id="cartEmpty" class="cart-empty">
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="proceedToInquiry" class="btn btn-primary" style="display: none;">Proceed to Inquiry</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Inquiry Form Modal -->
+    <div id="inquiryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Service Inquiry Form</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="inquiryForm">
+                    <div class="form-group">
+                        <label for="customerName">Full Name *</label>
+                        <input type="text" id="customerName" name="customerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerEmail">Email Address *</label>
+                        <input type="email" id="customerEmail" name="customerEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number *</label>
+                        <input type="tel" id="customerPhone" name="customerPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="propertyType">Property Type</label>
+                        <select id="propertyType" name="propertyType">
+                            <option value="">Select Property Type</option>
+                            <option value="residential">Residential</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="both">Both</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="serviceNeeds">Service Needs</label>
+                        <textarea id="serviceNeeds" name="serviceNeeds" rows="4" placeholder="Please describe your security needs..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="selectedItems">Selected Items</label>
+                        <div id="selectedItemsDisplay"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Thank You Modal -->
+    <div id="thankYouModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Thank You!</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="thank-you-content">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Thank you for your inquiry!</h3>
+                    <p>We have received your request and will contact you soon to discuss your security needs.</p>
+                    <p>Our team will review your requirements and provide you with a customized quote within 24 hours.</p>
+                    <div class="contact-reminder">
+                        <p><strong>Need immediate assistance?</strong></p>
+                        <p>Call us at: <a href="tel:+19143345549">+1 (914) 334-5549</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <style>
+        .page-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 120px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .page-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .packages-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .commercial-packages {
+            background: #f8f9fa;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: #1e3c72;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .package-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .package-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .package-card.featured {
+            border: 3px solid #667eea;
+            transform: scale(1.05);
+        }
+
+        .package-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #ffd700;
+            color: #1e3c72;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 1;
+        }
+
+        .package-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .package-header h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .package-price {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .period {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        .package-features {
+            padding: 2rem;
+        }
+
+        .package-features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .package-features li {
+            padding: 0.8rem 0;
+            display: flex;
+            align-items: center;
+            color: #666;
+        }
+
+        .package-features li i {
+            color: #28a745;
+            margin-right: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .package-actions {
+            padding: 0 2rem 2rem;
+            display: flex;
+            gap: 1rem;
+            flex-direction: column;
+        }
+
+        .addons-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .addons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .addon-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .addon-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .addon-image {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 3rem;
+        }
+
+        .addon-content {
+            padding: 2rem;
+        }
+
+        .addon-content h3 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+        }
+
+        .addon-content p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .addon-price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 1.5rem;
+        }
+
+        .custom-solutions {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .custom-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .custom-text h2 {
+            font-size: 2.5rem;
+            color: #1e3c72;
+            margin-bottom: 1.5rem;
+        }
+
+        .custom-text p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .custom-features {
+            margin-bottom: 2rem;
+        }
+
+        .custom-feature {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+
+        .custom-feature i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-right: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .custom-feature h3 {
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+        }
+
+        .custom-feature p {
+            color: #666;
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        .custom-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .custom-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .faq-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border: 1px solid #eee;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            background: #f8f9fa;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #e9ecef;
+        }
+
+        .faq-question h3 {
+            color: #1e3c72;
+            margin: 0;
+            font-size: 1.2rem;
+        }
+
+        .faq-question i {
+            color: #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 1.5rem;
+            max-height: 200px;
+        }
+
+        .faq-answer p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .packages-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .package-card.featured {
+                transform: none;
+            }
+
+            .custom-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .custom-text h2 {
+                font-size: 2rem;
+            }
+
+            .custom-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+    <script>
+        // FAQ functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all FAQ items
+                    faqItems.forEach(faqItem => {
+                        faqItem.classList.remove('active');
+                    });
+                    
+                    // Open clicked item if it wasn't active
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
